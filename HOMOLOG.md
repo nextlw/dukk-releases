@@ -1,13 +1,13 @@
-<!-- versao: 0.44.4-hml.290 -->
-# Dukk Homolog 0.44.4-hml.290
+<!-- versao: 0.44.5-hml.291 -->
+# Dukk Homolog 0.44.5-hml.291
 
 Versão de **homologação** do Dukk Enterprise: fala com `dukk.homolog.dukk.com.br` (os PRs abertos do dukk-code e do Enterprise), entra com o mesmo login de sempre e instala **ao lado** do Dukk normal, com pasta de dados própria.
 
 | Sistema | Instalador |
 |---|---|
-| **macOS (Intel e Apple Silicon)** | [Dukk-Homolog-0.44.4-hml.290-macos.dmg](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.4-hml.290-macos/Dukk-Homolog-0.44.4-hml.290-macos.dmg) |
-| **Windows 10/11** | [Dukk-Homolog-0.44.4-hml.290-windows-setup.exe](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.4-hml.290-windows/Dukk-Homolog-0.44.4-hml.290-windows-setup.exe) |
-| **Linux (x86-64)** | [Dukk-Homolog-0.44.4-hml.290-linux-amd64.tar.gz](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.4-hml.290-linux/Dukk-Homolog-0.44.4-hml.290-linux-amd64.tar.gz) |
+| **macOS (Intel e Apple Silicon)** | [Dukk-Homolog-0.44.5-hml.291-macos.dmg](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.5-hml.291-macos/Dukk-Homolog-0.44.5-hml.291-macos.dmg) |
+| **Windows 10/11** | [Dukk-Homolog-0.44.5-hml.291-windows-setup.exe](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.5-hml.291-windows/Dukk-Homolog-0.44.5-hml.291-windows-setup.exe) |
+| **Linux (x86-64)** | [Dukk-Homolog-0.44.5-hml.291-linux-amd64.tar.gz](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.5-hml.291-linux/Dukk-Homolog-0.44.5-hml.291-linux-amd64.tar.gz) |
 
 ## Avisos ao abrir (instaladores sem assinatura)
 
