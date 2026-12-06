@@ -1,22 +1,22 @@
 {
-  "versao": "0.44.6-hml.296",
-  "notas": "Homolog 0.44.6-hml.296 (commit cc4e2db): a main mais os PRs abertos.",
+  "versao": "0.44.6-hml.297",
+  "notas": "Homolog 0.44.6-hml.297 (commit a743a00): a main mais os PRs abertos.",
   "plataformas": {
     "darwin/arm64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.296-macos/Dukk-Homolog-0.44.6-hml.296-macos.dmg",
-      "sha256": "389d7a0acb16016dd19339a007555f81b9fe79550a1215cd81ca41d51f2e9566"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.297-macos/Dukk-Homolog-0.44.6-hml.297-macos.dmg",
+      "sha256": "c70c5dc44daefe8a44b66873d4276836c405de5e53c1143fdacc31f926f963f2"
     },
     "darwin/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.296-macos/Dukk-Homolog-0.44.6-hml.296-macos.dmg",
-      "sha256": "389d7a0acb16016dd19339a007555f81b9fe79550a1215cd81ca41d51f2e9566"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.297-macos/Dukk-Homolog-0.44.6-hml.297-macos.dmg",
+      "sha256": "c70c5dc44daefe8a44b66873d4276836c405de5e53c1143fdacc31f926f963f2"
     },
     "windows/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.296-windows/Dukk-Homolog-0.44.6-hml.296-windows-setup.exe",
-      "sha256": "48a83540fd77a95e95af14fe6568569b378289e184088f3b3fdf7046f5273914"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.297-windows/Dukk-Homolog-0.44.6-hml.297-windows-setup.exe",
+      "sha256": "96d8ac0bd802b3959d8b13842b67926d75e3097b2d8376cecd6d1581ac439269"
     },
     "linux/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.296-linux/Dukk-Homolog-0.44.6-hml.296-linux-amd64.tar.gz",
-      "sha256": "146960b0b9e8fdb8fe9707b393707cd0d306c84e270014c2540097fa35dd4113"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.44.6-hml.297-linux/Dukk-Homolog-0.44.6-hml.297-linux-amd64.tar.gz",
+      "sha256": "995e4e1a3afbe24c627ff09e17654e5943c2ff04b2d5dfd017abe0661451616d"
     }
   }
 }
