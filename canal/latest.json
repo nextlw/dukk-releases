@@ -1,22 +1,22 @@
 {
-  "versao": "0.50.0-hml.352",
-  "notas": "Homolog 0.50.0-hml.352 (commit 9e5ab37): a main mais os PRs abertos.",
+  "versao": "0.50.0-hml.353",
+  "notas": "Homolog 0.50.0-hml.353 (commit 88ef9f8): a main mais os PRs abertos.",
   "plataformas": {
     "darwin/arm64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.352-macos/Dukk-Homolog-0.50.0-hml.352-macos.dmg",
-      "sha256": "873fbff0838f74eedce75a728d777fc77646722b8f9461ee4b85f331877835c4"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.353-macos/Dukk-Homolog-0.50.0-hml.353-macos.dmg",
+      "sha256": "853cef9f68dde47735f94961d0d57c036f92a07672c37178014558656817e8fc"
     },
     "darwin/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.352-macos/Dukk-Homolog-0.50.0-hml.352-macos.dmg",
-      "sha256": "873fbff0838f74eedce75a728d777fc77646722b8f9461ee4b85f331877835c4"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.353-macos/Dukk-Homolog-0.50.0-hml.353-macos.dmg",
+      "sha256": "853cef9f68dde47735f94961d0d57c036f92a07672c37178014558656817e8fc"
     },
     "windows/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.352-windows/Dukk-Homolog-0.50.0-hml.352-windows-setup.exe",
-      "sha256": "2289617ffe57683af576b759ad8015bc971c65f32d43f48abae7cf1acf6bbd4a"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.353-windows/Dukk-Homolog-0.50.0-hml.353-windows-setup.exe",
+      "sha256": "fb157a75cfc0b8264da8e2ed09feb7206a034cc3e54a2d6af61da45669d3bd6d"
     },
     "linux/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.352-linux/Dukk-Homolog-0.50.0-hml.352-linux-amd64.tar.gz",
-      "sha256": "ea8a47afa274c80b0fc881fcae22d569a0fd7aae059c5ab68437a9f1fe42ab1a"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.50.0-hml.353-linux/Dukk-Homolog-0.50.0-hml.353-linux-amd64.tar.gz",
+      "sha256": "8764db6d5fbaf34f9d8c4804e39bc1fc772b0a818b9b61d2942b793a03708461"
     }
   }
 }
