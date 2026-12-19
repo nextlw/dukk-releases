@@ -1,22 +1,22 @@
 {
   "versao": "0.54.0-hml.382",
-  "notas": "Homolog 0.54.0-hml.382 (commit c243c5a): a main mais os PRs abertos.",
+  "notas": "Homolog 0.54.0-hml.382 (commit 541436e): a main mais os PRs abertos.",
   "plataformas": {
     "darwin/arm64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.54.0-hml.382-macos/Dukk-Homolog-0.54.0-hml.382-macos.dmg",
-      "sha256": "a8149c7d35b9d7166154f2dfcf1092c44eed2953547b91b9db14c96b78087ec0"
+      "sha256": "b634dc0e9826d5e4d0e482e8290f54883bf56ab9a94cc176ba8e88adf21fa420"
     },
     "darwin/amd64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.54.0-hml.382-macos/Dukk-Homolog-0.54.0-hml.382-macos.dmg",
-      "sha256": "a8149c7d35b9d7166154f2dfcf1092c44eed2953547b91b9db14c96b78087ec0"
+      "sha256": "b634dc0e9826d5e4d0e482e8290f54883bf56ab9a94cc176ba8e88adf21fa420"
     },
     "windows/amd64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.54.0-hml.382-windows/Dukk-Homolog-0.54.0-hml.382-windows-setup.exe",
-      "sha256": "4a52f8ac85f1f3ff2233fef820985cad2b53e9c30a8d01cf73c60f8992b4af95"
+      "sha256": "d1fd7a428bf90a3061f83255554ad7edc8e6f8f91259bb1b94c5ab7b04adee25"
     },
     "linux/amd64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.54.0-hml.382-linux/Dukk-Homolog-0.54.0-hml.382-linux-amd64.tar.gz",
-      "sha256": "b11270e602b9241e48b6fdda6b0a9fe414d5c91c1044018ddf25f42f04976d57"
+      "sha256": "2703634e624661ac604c03f74215be34d790b6c82531f1248745f28a31f233ed"
     }
   }
 }
