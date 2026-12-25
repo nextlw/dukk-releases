@@ -1,22 +1,22 @@
 {
   "versao": "0.58.0-hml.430",
-  "notas": "Homolog 0.58.0-hml.430 (commit 04b05a8): a main mais os PRs abertos.",
+  "notas": "Homolog 0.58.0-hml.430 (commit 7098e02): a main mais os PRs abertos.",
   "plataformas": {
     "darwin/arm64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.430-macos/Dukk-Homolog-0.58.0-hml.430-macos.dmg",
-      "sha256": "8c70b6f724356f93d30a2c3ef2b3ed073f44e9e4f9cb6f4b9ae655016cf91e6b"
+      "sha256": "acc879bb7b7005264af05213767d6371a36556c25a8323281c1d3d9bded40f04"
     },
     "darwin/amd64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.430-macos/Dukk-Homolog-0.58.0-hml.430-macos.dmg",
-      "sha256": "8c70b6f724356f93d30a2c3ef2b3ed073f44e9e4f9cb6f4b9ae655016cf91e6b"
+      "sha256": "acc879bb7b7005264af05213767d6371a36556c25a8323281c1d3d9bded40f04"
     },
     "windows/amd64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.430-windows/Dukk-Homolog-0.58.0-hml.430-windows-setup.exe",
-      "sha256": "2f3ff57bab36a1c2afeb191a7a0d87956333c4e204057ec224ad9cfa957b8dd0"
+      "sha256": "d6a9772115f85c14d8ff86bca80f7423c2b615b3d8407996805df74af1f03748"
     },
     "linux/amd64": {
       "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.430-linux/Dukk-Homolog-0.58.0-hml.430-linux-amd64.tar.gz",
-      "sha256": "524c193a9d7d8b921d8459a0e646cd4474d1e4d92f1baaa6d7f88968395c6432"
+      "sha256": "4e867dd645fb55124a3e0240e27facee7bd748e7b832c4640afde5b5a6e7943c"
     }
   }
 }
