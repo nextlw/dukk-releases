@@ -1,13 +1,13 @@
-<!-- versao: 0.58.0-hml.433 -->
-# Dukk Homolog 0.58.0-hml.433
+<!-- versao: 0.58.0-hml.434 -->
+# Dukk Homolog 0.58.0-hml.434
 
 Versão de **homologação** do Dukk Enterprise: fala com `dukk.homolog.dukk.com.br` (os PRs abertos do dukk-code e do Enterprise), entra com o mesmo login de sempre e instala **ao lado** do Dukk normal, com pasta de dados própria.
 
 | Sistema | Instalador |
 |---|---|
-| **macOS (Intel e Apple Silicon)** | [Dukk-Homolog-0.58.0-hml.433-macos.dmg](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.433-macos/Dukk-Homolog-0.58.0-hml.433-macos.dmg) |
-| **Windows 10/11** | [Dukk-Homolog-0.58.0-hml.433-windows-setup.exe](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.433-windows/Dukk-Homolog-0.58.0-hml.433-windows-setup.exe) |
-| **Linux (x86-64)** | [Dukk-Homolog-0.58.0-hml.433-linux-amd64.tar.gz](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.433-linux/Dukk-Homolog-0.58.0-hml.433-linux-amd64.tar.gz) |
+| **macOS (Intel e Apple Silicon)** | [Dukk-Homolog-0.58.0-hml.434-macos.dmg](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.434-macos/Dukk-Homolog-0.58.0-hml.434-macos.dmg) |
+| **Windows 10/11** | [Dukk-Homolog-0.58.0-hml.434-windows-setup.exe](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.434-windows/Dukk-Homolog-0.58.0-hml.434-windows-setup.exe) |
+| **Linux (x86-64)** | [Dukk-Homolog-0.58.0-hml.434-linux-amd64.tar.gz](https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.58.0-hml.434-linux/Dukk-Homolog-0.58.0-hml.434-linux-amd64.tar.gz) |
 
 ## Avisos ao abrir (instaladores sem assinatura)
 
