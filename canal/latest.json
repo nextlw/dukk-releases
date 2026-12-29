@@ -1,22 +1,22 @@
 {
-  "versao": "0.59.2-hml.441",
-  "notas": "Homolog 0.59.2-hml.441 (commit 1b36811): a main mais os PRs abertos.",
+  "versao": "0.59.2-hml.442",
+  "notas": "Homolog 0.59.2-hml.442 (commit 4075306): a main mais os PRs abertos.",
   "plataformas": {
     "darwin/arm64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.441-macos/Dukk-Homolog-0.59.2-hml.441-macos.dmg",
-      "sha256": "f7973bbd5258aa60c54b5fafc09325c5ebaa83007753d9284b57e9b829b93b8a"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.442-macos/Dukk-Homolog-0.59.2-hml.442-macos.dmg",
+      "sha256": "5cf58d92b560b781fb164e3fa3fedcd6c87a36ba5a1ac42abf73e706ecf67157"
     },
     "darwin/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.441-macos/Dukk-Homolog-0.59.2-hml.441-macos.dmg",
-      "sha256": "f7973bbd5258aa60c54b5fafc09325c5ebaa83007753d9284b57e9b829b93b8a"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.442-macos/Dukk-Homolog-0.59.2-hml.442-macos.dmg",
+      "sha256": "5cf58d92b560b781fb164e3fa3fedcd6c87a36ba5a1ac42abf73e706ecf67157"
     },
     "windows/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.441-windows/Dukk-Homolog-0.59.2-hml.441-windows-setup.exe",
-      "sha256": "f9b8d7334cfdd7096a691d50118d6964fc1ffcba4e7e0d0b85fb9251992312cd"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.442-windows/Dukk-Homolog-0.59.2-hml.442-windows-setup.exe",
+      "sha256": "4cb0145e62e95fbc4f2ea5b4988ac1f0a3d18afb35f40cb9eed22abc59424cb4"
     },
     "linux/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.441-linux/Dukk-Homolog-0.59.2-hml.441-linux-amd64.tar.gz",
-      "sha256": "f1e7a7583ab8431be8cdda61f8e5cbc1838fcb16bc10ca8eb37da0dcd5516846"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.59.2-hml.442-linux/Dukk-Homolog-0.59.2-hml.442-linux-amd64.tar.gz",
+      "sha256": "e77041c5e48c958cdeb9d0f7ddd53c63122520dd6da3ba66e6a1759ead3e1b3b"
     }
   }
 }
