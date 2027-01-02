@@ -1,22 +1,22 @@
 {
-  "versao": "0.60.2-hml.449",
-  "notas": "Homolog 0.60.2-hml.449 (commit 6f2991c): a main mais os PRs abertos.",
+  "versao": "0.60.2-hml.450",
+  "notas": "Homolog 0.60.2-hml.450 (commit 8368e96): a main mais os PRs abertos.",
   "plataformas": {
     "darwin/arm64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.449-macos/Dukk-Homolog-0.60.2-hml.449-macos.dmg",
-      "sha256": "486281d49c084c6826c342f2d39f7157b955919ff2a88e3d4d97819301e37c65"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.450-macos/Dukk-Homolog-0.60.2-hml.450-macos.dmg",
+      "sha256": "0c24ce6f62d06666e3b16a66ef65432cfeb284838f599104c238b48a2fdf7be9"
     },
     "darwin/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.449-macos/Dukk-Homolog-0.60.2-hml.449-macos.dmg",
-      "sha256": "486281d49c084c6826c342f2d39f7157b955919ff2a88e3d4d97819301e37c65"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.450-macos/Dukk-Homolog-0.60.2-hml.450-macos.dmg",
+      "sha256": "0c24ce6f62d06666e3b16a66ef65432cfeb284838f599104c238b48a2fdf7be9"
     },
     "windows/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.449-windows/Dukk-Homolog-0.60.2-hml.449-windows-setup.exe",
-      "sha256": "44d7a72c00a4c4ad38324a586ceb18367e027babbfcf0bd17a79d9c08cf6e90b"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.450-windows/Dukk-Homolog-0.60.2-hml.450-windows-setup.exe",
+      "sha256": "3b15f58858a5d2b630c1b598e0878d1ea6edf686ff3628f3e33de81916066071"
     },
     "linux/amd64": {
-      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.449-linux/Dukk-Homolog-0.60.2-hml.449-linux-amd64.tar.gz",
-      "sha256": "2ce855d6c1499d5860a56f8aefa310cbbd43f24611c6709f14cf743960b2f101"
+      "url": "https://github.com/nextlw/dukk-releases/releases/download/homolog-v0.60.2-hml.450-linux/Dukk-Homolog-0.60.2-hml.450-linux-amd64.tar.gz",
+      "sha256": "3dcb6068be0e33bc106de6959f879e169dc2357a6d7d3a6cc968e537ac0f94bd"
     }
   }
 }
